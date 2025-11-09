@@ -1,0 +1,22 @@
+{
+  "name": "learning-git",
+  "version": "1.0.0",
+  "description": "Learning Git and Git hub <Br> Author - varnita jain",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/varnitajain19-Self/Learning-Git.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/varnitajain19-Self/Learning-Git/issues"
+  },
+  "homepage": "https://github.com/varnitajain19-Self/Learning-Git#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  }
+}
